@@ -2,7 +2,7 @@
 date: '2026-12-02'
 title: 'LaunchKit'
 github: 'https://github.com/jabinx92/launchkit'
-external: 'https://launchkit-pc-app-installer.jabinx92.chatgpt.site/'
+external: 'https://jabinx92.github.io/launchkit/'
 tech:
   - JavaScript
   - HTML
