@@ -1,5 +1,5 @@
 ---
-date: '1'
+date: '2'
 title: 'Rift Scout'
 cover: './rift-scout.png'
 external: 'https://rift-scout-jabinx92.jabinx92.chatgpt.site/'
